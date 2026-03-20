@@ -1,0 +1,35 @@
+Dokumentacja projektu – Wypożyczalnia książek
+Opis:
+Strona internetowa pozwalajaca na przeglądanie i wypożyczanie książek oraz zarządzanie nimi przez administratora.
+Struktura:
+
+index.php – lista książek i wypożyczanie
+
+info.php – informacje o bibliotece
+
+login.php – logowanie administratora
+
+panel.php – zarządzanie książkami
+Funkcje:
+
+wyświetlanie książek z bazy
+
+wypożyczanie książek
+
+logowanie i wylogowanie
+
+dodawanie, usuwanie i edycja książek
+
+komunikaty JavaScript
+Technologie:
+HTML, CSS, JavaScript, PHP, SQL
+
+Baza danych:
+
+ksiazka – dane książek
+
+admin – dane logowania
+
+Login:
+Admin
+1910
